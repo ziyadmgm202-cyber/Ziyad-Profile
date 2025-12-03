@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ziyad | Django Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Ziyad</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Ziyad</span></h1>
+      <h2>Python Django Developer</h2>
+      <p>I build dynamic, scalable, and efficient web applications using Django.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I'm Ziyad, a passionate Python Django developer.
+      I specialize in creating backend systems, REST APIs,
+      dynamic websites, and scalable web applications using Django & Python.
+    </p>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section bg">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">Python</div>
+      <div class="skill">Django</div>
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">PostgreSQL</div>
+      <div class="skill">REST API</div>
+      <div class="skill">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div class="projects-container">
+
+      <div class="project-card">
+        <h3>Blog Platform</h3>
+        <p>Django-based blog system with authentication and admin panel.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>E-commerce System</h3>
+        <p>Online store built using Django with payment integration.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Task Manager</h3>
+        <p>Task and productivity app built using Django and JavaScript.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section bg">
+    <h2>Contact Me</h2>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Ziyad | Python Django Developer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
