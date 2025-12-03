@@ -1,101 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ziyad | Django Developer</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ziyad — Python Django Developer</title>
+  <meta name="description" content="Ziyad — Python & Django developer. Backend, REST APIs, web apps." />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="theme-dark">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <button id="themeToggle" aria-label="Toggle dark/light mode" class="theme-btn">☼</button>
+        <a href="#home" class="logo">Ziyad</a>
+        <span class="subtitle">Python · Django</span>
+      </div>
 
-  <!-- NAVBAR -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">Ziyad</div>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="menu-btn" onclick="toggleMenu()">☰</div>
-    </nav>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home" class="navlink">Home</a></li>
+          <li><a href="#about" class="navlink">About</a></li>
+          <li><a href="#skills" class="navlink">Skills</a></li>
+          <li><a href="#projects" class="navlink">Projects</a></li>
+          <li><a href="#contact" class="navlink">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <h1>Hi, I'm <span>Ziyad</span></h1>
-      <h2>Python Django Developer</h2>
-      <p>I build dynamic, scalable, and efficient web applications using Django.</p>
-      <a href="#projects" class="btn">View My Work</a>
-    </div>
-  </section>
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi — I’m <span class="accent">Ziyad</span></h1>
+          <p class="lead">I build scalable backend systems & web apps using <strong>Python</strong> and <strong>Django</strong>. REST APIs, PostgreSQL, testing, and clean code.</p>
 
-  <!-- ABOUT SECTION -->
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <p>
-      I'm Ziyad, a passionate Python Django developer.
-      I specialize in creating backend systems, REST APIs,
-      dynamic websites, and scalable web applications using Django & Python.
-    </p>
-  </section>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
 
-  <!-- SKILLS SECTION -->
-  <section id="skills" class="section bg">
-    <h2>My Skills</h2>
-    <div class="skills-container">
-      <div class="skill">Python</div>
-      <div class="skill">Django</div>
-      <div class="skill">HTML5</div>
-      <div class="skill">CSS3</div>
-      <div class="skill">JavaScript</div>
-      <div class="skill">PostgreSQL</div>
-      <div class="skill">REST API</div>
-      <div class="skill">Git & GitHub</div>
-    </div>
-  </section>
+          <ul class="quick-info">
+            <li>📍 Available for remote work</li>
+            <li>⚙️ Open to Django & backend roles</li>
+          </ul>
+        </div>
 
-  <!-- PROJECTS SECTION -->
-  <section id="projects" class="section">
-    <h2>My Projects</h2>
-    <div class="projects-container">
+        <!-- PROFILE PHOTO + SUMMARY -->
+        <aside class="profile-card" aria-label="Profile">
+          <div class="photo-wrap">
+            <!-- Replace profile.jpg with your image (same folder) -->
+            <img src="ziyad.JPG" alt="Ziyad profile photo" id="profilePhoto" />
+            <div class="photo-overlay">Ziyad<br/><small>Django Developer</small></div>
+          </div>
 
-      <div class="project-card">
-        <h3>Blog Platform</h3>
-        <p>Django-based blog system with authentication and admin panel.</p>
+          <div class="profile-stats">
+            <div>
+              <strong>Experience</strong>
+              <span>3+ years</span>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <span>Remote / India</span>
+            </div>
+          </div>
+        </aside>
       </div>
+    </section>
 
-      <div class="project-card">
-        <h3>E-commerce System</h3>
-        <p>Online store built using Django with payment integration.</p>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="about-text">I’m <strong>Ziyad</strong>, a practical Python developer making backend systems with Django. I enjoy writing clear, tested code and delivering performant APIs and web apps that scale.</p>
+        <div class="cards-row">
+          <div class="info-card">
+            <h3>What I do</h3>
+            <p>Backend development, REST API design, database modeling, test-driven development, and CI/CD.</p>
+          </div>
+          <div class="info-card">
+            <h3>Tools</h3>
+            <p>Django, DRF, Celery, PostgreSQL, Docker, Git, GitHub Actions.</p>
+          </div>
+          <div class="info-card">
+            <h3>Soft skills</h3>
+            <p>Problem solving, collaborating with designers, mentoring, and clear technical communication.</p>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="project-card">
-        <h3>Task Manager</h3>
-        <p>Task and productivity app built using Django and JavaScript.</p>
+    <!-- SKILLS -->
+    <section id="skills" class="section bg">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="skill-head"><span>Python</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="90"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>Django</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="88"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>REST APIs</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="85"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>JavaScript</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="70"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>PostgreSQL</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head"><span>Docker</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="65"></div></div>
+          </div>
+        </div>
       </div>
+    </section>
 
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Blog Platform</h3>
+            <p>Custom Django CMS with user auth, admin, and rich editor. Post scheduling & search.</p>
+            <p class="tag-row"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></p>
+          </article>
+
+          <article class="project-card">
+            <h3>E-commerce API</h3>
+            <p>RESTful API for product, orders, and payments. JWT auth, pagination, and tests.</p>
+            <p class="tag-row"><span class="tag">DRF</span><span class="tag">Stripe</span></p>
+          </article>
+
+          <article class="project-card">
+            <h3>Task Manager</h3>
+            <p>Small productivity app with task CRUD & background jobs using Celery.</p>
+            <p class="tag-row"><span class="tag">Django</span><span class="tag">Celery</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section bg">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>If you'd like to discuss a project or role, send a message — I typically respond within 48 hours.</p>
+
+          <ul class="contact-meta">
+            <li>Email: <a href="mailto:ziyadmgm202@gmail.com">ziyadmgm202@gmail.com</a></li>
+            <li>GitHub: <a href="https://github.com/ziyadmgm202-cyber" target="_blank" rel="noopener">ziyadmgm202-cyber</a></li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form" autocomplete="on" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" id="name" required placeholder="Your name" />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" id="email" required placeholder="you@example.com" />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" id="message" rows="5" required placeholder="Tell me about your project"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send message</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+          </div>
+
+          <p id="formMsg" class="form-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ziyad · Python Django Developer</p>
     </div>
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="section bg">
-    <h2>Contact Me</h2>
-
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-    </form>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2025 Ziyad | Python Django Developer</p>
   </footer>
 
   <script src="script.js"></script>
